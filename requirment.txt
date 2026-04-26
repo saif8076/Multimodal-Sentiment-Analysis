@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+opencv-python-headless
+requests
+Pillow
+nltk
+deepface
+ultralytics
+openai-whisper
+moviepy
+tensorflow
+tf-keras
