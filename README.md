@@ -64,7 +64,7 @@ Product Sentinel AI does all three in seconds.
 ---
 ## 🎥 See It In Action
 
-**[▶️ Watch 2-minute demo video](YOUR_YOUTUBE_LINK)**
+https://github.com/user-attachments/assets/8432efc3-a6ce-4c3f-a5a6-38944831a0cb
 
 Or scroll down for screenshots.
 
@@ -99,7 +99,7 @@ pip install -r requirements.txt
 
 ### Step 4: Run It
 ```bash
-streamlit run v7.py
+streamlit run main.py
 ```
 
 Your app opens at `http://localhost:8501`
@@ -312,11 +312,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 ---
 
-## 📝 License
-
-MIT License – Use however you want, just mention us. Free for personal and commercial use.
-
----
 
 ## ❓ FAQ
 
@@ -370,7 +365,11 @@ A: Never. Your reviews are processed locally or sent only to Google's API (encry
 - And Python community ❤️
 
 ---
+## Author
 
+Mohammed Saif
+--
 **Made for sellers and brands who care about their customers.**
 
 ⭐ If you find this useful, consider starring the repo!
+---
